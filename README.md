@@ -62,7 +62,7 @@ A calculator app built with Flutter for my laboratory quiz.
 
 ## 📫 Contact
 
-- 📧 Email: your-email@example.com
+- 📧 Email: moralemmanuel25@gmail.com
 - 💼 GitHub: [@moralemmanuel25-stack](https://github.com/moralemmanuel25-stack)
 
 ---
